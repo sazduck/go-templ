@@ -1,0 +1,12 @@
+package greet
+
+type IndexProps struct {
+	Name string;
+	Id int;
+	
+}
+templ Index(props IndexProps) {
+	<h1>Hello, world!</h1>
+	<div>Hello, {props.Name}!</div>
+}
+
