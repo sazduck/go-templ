@@ -12,7 +12,6 @@ type handlerFunc func(w http.ResponseWriter, r *http.Request) error
 func RegisterRoutes(r *chi.Mux) {
 	greet := greetHandler{}
 
-
 	r.Route("/greet", func(r chi.Router) {
 		r.Get("/{name}", handler(greet.handleIndex))
 	})
